@@ -1,0 +1,15 @@
+de_furiousdust - Bomb/Defuse
+By Essential (Essential@delfi.lt).
+
+INFORMATIONS:
+Remake of the famous "de_dust2" map with the FasT and FuRiouS theme!
+The same gameplay, only new models, textures, sounds.
+
+Terrorists: The Terrorist carrying the C4 must destroy one of the chemical weapon stashes.
+
+Counter-Terrorists: Prevent Terrorists from bombing chemical weapon crates.
+Team members must defuse any bombs that threaten targeted areas.
+
+Other Notes: There are 2 chemical weapon stashes in the mission.
+
+(Press FIRE to continue)
